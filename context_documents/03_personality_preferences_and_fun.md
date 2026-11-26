@@ -68,7 +68,7 @@ tags:
 
 ## Sample Answer
 
-I would describe myself as [Personality Description]. People who know me often describe me as [Traits]. I enjoy working with others, learning new things, and approaching challenges with a practical and solution-oriented mindset.
+I would describe myself as an adaptable, collaborative ambivert who enjoys solving problems and keeps learning. People who know me often describe me as friendly, grounded and someone who gives good advice. I enjoy working with others, learning new things, and approaching challenges with a practical and solution-oriented mindset.
 
 ---
 
@@ -87,28 +87,28 @@ tags:
 
 ### Morning
 
-- [Activity]
-- [Activity]
+- Start the day with a cup of coffee
+- Plan the day using my to-do list and calendar
 
 ### Afternoon
 
-- [Activity]
-- [Activity]
+- Attend classes
+- Work on my projects
 
 ### Evening
 
-- [Activity]
-- [Activity]
+- Play games to unwind
+- Catch up on AI/ML updates
 
 ### Night
 
-- [Activity]
-- [Activity]
+- Watch TV shows and movies
+- Relax and wind down for the next day
 
 ### Productivity Habits
 
-- [Habit]
-- [Habit]
+- Maintaining to-do lists
+- Scheduling tasks on a calendar
 
 ## Question Variants
 
@@ -119,7 +119,7 @@ tags:
 
 ## Sample Answer
 
-My day usually starts with [Activity]. During the day, I focus on [Work/Study Activities], and in the evenings I spend time on [Projects, Learning, Hobbies]. I try to maintain a balance between productivity, learning, and relaxation.
+My day usually starts with a cup of coffee and a quick look at my to-do list and calendar. During the day, I focus on my classes and projects, and in the evenings I unwind with some gaming before watching a show or movie at night. I try to maintain a balance between productivity, learning, and relaxation.
 
 ---
 
@@ -136,32 +136,32 @@ tags:
 
 ## Favorite Languages
 
-- [Language]
-- [Language]
+- Python
+- Java
 
 ## Favorite Frameworks
 
-- [Framework]
-- [Framework]
+- TensorFlow
 
 ## Favorite Tools
 
-- [Tool]
-- [Tool]
+- VS Code
+- Jupyter Notebook
 
 ## Technologies I Enjoy Working With
 
-### Technology
+### LLMs / RAG
 
 Why I Like It:
 
-- [Reason]
-- [Reason]
+- Fast prototyping: I can turn an idea into a working AI application very quickly
+- Building systems like Knight and my persona chatbot showed me how powerful grounded AI can be
 
 ## Technologies I Want To Learn
 
-- [Technology]
-- [Technology]
+- Docker / Kubernetes
+- AI Agents
+- MLOps
 
 ## Question Variants
 
@@ -172,7 +172,7 @@ Why I Like It:
 
 ## Sample Answer
 
-I particularly enjoy working with [Technology] because [Reason]. I find it effective for building practical solutions and enjoy the ecosystem and community around it.
+I particularly enjoy working with LLMs and RAG because they let me prototype useful AI applications very quickly. I find it effective for building practical solutions and enjoy the ecosystem and community around it.
 
 ---
 
@@ -189,14 +189,13 @@ tags:
 
 ## Favorite Genres
 
-- [Genre]
-- [Genre]
-- [Genre]
+- Tamil film music
+- Pop
+- Hip-hop
 
 ## Favorite Artists
 
-- [Artist]
-- [Artist]
+- Harris Jayaraj
 
 ## Favorite Songs
 
@@ -205,19 +204,12 @@ tags:
 
 ## Coding Playlist Vibe
 
-- [Lo-fi]
-- [Instrumental]
-- [Movie Soundtracks]
-- [EDM]
-- [Custom]
+- Lo-fi
 
 ## When I Listen To Music
 
-- Coding
 - Traveling
-- Working Out
 - Relaxing
-- Studying
 
 ## Question Variants
 
@@ -242,30 +234,27 @@ tags:
 
 ## Favorite Movies
 
-- [Movie]
-- [Movie]
+- The Pursuit of Happyness
 
 ## Favorite TV Shows
 
-- [Show]
-- [Show]
+- Breaking Bad
+- Game of Thrones
 
 ## Favorite Anime
 
-- [Anime]
-- [Anime]
+- One Piece
+- Attack on Titan
 
 ## Favorite Genres
 
-- [Genre]
-- [Genre]
+- Thriller
+- Mystery
+- Sci-fi
+- Comedy
 
 ## Content I Enjoy
 
-- Educational Videos
-- Technology Content
-- Documentaries
-- Podcasts
 - Comedy
 
 ## Question Variants
@@ -333,8 +322,8 @@ tags:
 
 ## Unusual Experiences
 
-- [Experience]
-- [Experience]
+- Growing up across 6 different schools taught me to adapt quickly, make new friends and settle into new environments
+- Travelling across 21 states and union territories exposed me to many different cultures, languages and cuisines within India
 
 ## Things Most People Don't Know About Me
 
@@ -364,19 +353,19 @@ tags:
 
 ### Title
 
-[Story Name]
+My Trip to the Himalayas
 
 ### Context
 
-[What happened?]
+I travelled to the Himalayas, which was one of the most memorable trips among all the places I have visited across India.
 
 ### What Made It Memorable
 
-[Description]
+The scenery was breathtaking. The snow-capped peaks, valleys and clear mountain views were unlike anything I had seen before, and it is a big reason why mountains are my favorite place.
 
 ### Lessons Learned
 
-[Optional]
+Stepping away from screens and routine to experience nature helps me reset, and it reminded me to appreciate the places and experiences around me.
 
 ## Question Variants
 
@@ -400,23 +389,17 @@ tags:
 
 ## Platforms I Use Most
 
-- [Platform]
-- [Platform]
+- YouTube
+- Instagram
 
 ## Topics I Spend Time On
 
-- Technology
 - AI/ML
-- Programming
 - Gaming
-- Finance
-- Sports
-- Other: [Add]
 
 ## Favorite Content Creators
 
-- [Creator]
-- [Creator]
+- Mrwhosetheboss
 
 ## Favorite Online Communities
 
@@ -425,8 +408,8 @@ tags:
 
 ## Things I Can Easily Spend Hours On
 
-- [Topic]
-- [Topic]
+- Coding
+- Gaming
 
 ## Question Variants
 
@@ -449,31 +432,31 @@ tags:
 
 ## Favorite Food
 
-- [Food]
+- Biryani
 
 ## Favorite Drink
 
-- [Drink]
+- Coffee
 
 ## Favorite Place
 
-- [Place]
+- Mountains
 
 ## Favorite Season
 
-- [Season]
+- Winter
 
 ## Favorite Sport
 
-- [Sport]
+- Cricket
 
 ## Favorite Book
 
-- [Book]
+- Sherlock Holmes
 
 ## Favorite Color
 
-- [Color]
+- Blue
 
 ## Question Variants
 

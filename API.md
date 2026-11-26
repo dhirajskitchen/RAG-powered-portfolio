@@ -111,7 +111,7 @@ Use `grounded` and `citations.length` to style replies. For example, show the "S
 ## 4. `GET /api/health`
 
 ```json
-{ "status": "ok", "chunks": 86 }
+{ "status": "ok", "chunks": 158 }
 ```
 
 `chunks` is the number of document chunks indexed. Use it for uptime monitors and to confirm your documents loaded. It does not call the LLM, so it is free.
@@ -219,7 +219,7 @@ question ──► greeting? ──yes──► canned reply (no LLM)
         cache hit? ──yes──► cached reply
                 │ no
                 ▼
-   BM25 search over 86 chunks (top 5, in memory, <1 ms)
+   BM25 search over about 160 chunks (top 5, in memory, <1 ms)
                 │
         no matches? ──yes──► refusal (no LLM)
                 │ no
@@ -237,7 +237,7 @@ question ──► greeting? ──yes──► canned reply (no LLM)
 
 Why this design: the documents total about 20 KB, so a keyword index is enough. It avoids loading embedding and reranker models and keeps startup and per-request latency low. Typical latency is about 1 to 1.5 seconds, almost all of it the LLM call.
 
-Chunking: files in `context_documents/` are split on `#` and `##` headings, YAML blocks are removed, and sections over about 1200 characters are split on paragraph boundaries. The `source` and `section` shown in citations come from the file name and these headings.
+Chunking: files in `context_documents/` are split on `#`, `##` and `###` headings (an `## Answer:` heading is nested under its `### Question:`), YAML blocks are removed, "Question Variants" lists are indexed as search aliases for the other chunks of the same topic instead of being separate chunks, and sections over about 1200 characters are split on paragraph boundaries. The `source` and `section` shown in citations come from the file name and these headings.
 
 ---
 
@@ -294,4 +294,4 @@ If the bot says "I don't have information" for something that *is* in the docume
 | `rag_api/llm.py` | Gemini call with Groq fallback |
 | `context_documents/` | The only source of truth for answers |
 | `requirements-api.txt` | Minimal runtime dependencies for deployment |
-| `main.py` | Older, separate prototype with a hardcoded persona. **Not** part of this API |
+| `main.py` | Session-based wrapper (`session_id` + `message`, server-side history) for the older React UI. It calls the same `answer()` pipeline, so it also answers only from `context_documents/` (citation markers are stripped) |

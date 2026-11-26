@@ -105,12 +105,15 @@ async def health():
 @app.post("/api/chat", response_model=ChatResponse)
 async def chat(req: ChatRequest, request: Request):
     _rate_limit(request.client.host if request.client else "unknown")
-    message = req.message.strip()
+    return await answer(req.message.strip(), req.history)
 
+
+async def answer(message: str, history: list[Turn]) -> dict:
+    """Core RAG step, shared by every front end: retrieve, one LLM call, validate citations."""
     if _GREETING_RE.match(message):
         return _refusal(GREETING, grounded=True)
 
-    history = req.history[-4:]
+    history = history[-4:]
     last_user = next((t.content for t in reversed(history) if t.role == "user"), "")
     # Short follow-ups ("what about that?") borrow the previous question for retrieval.
     query = f"{last_user} {message}" if len(message.split()) < 4 and last_user else message

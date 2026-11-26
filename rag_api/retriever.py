@@ -40,33 +40,40 @@ class Chunk:
     source: str
     section: str
     text: str
+    aliases: str = ""  # sample questions for the same topic; indexed but never shown
 
 
 def _sections(text: str):
-    """Yield (section_title, body) split on '#' and '##' headings."""
-    h1 = h2 = ""
+    """Yield (section_title, body) split on '#', '##' and '###' headings.
+
+    The title is the heading path, e.g. "FAQ > Question: Why should we hire you? > Answer:".
+    """
+    path: list[str] = []
     body: list[str] = []
     in_code = False
-
-    def title() -> str:
-        return " > ".join(t for t in (h1, h2) if t)
 
     for line in text.splitlines():
         if line.startswith("```"):
             in_code = not in_code
-        m = None if in_code else re.match(r"(#{1,2}) (.+)", line)
+        m = None if in_code else re.match(r"(#{1,3}) (.+)", line)
         if m:
             if body:
-                yield title(), "\n".join(body)
+                yield " > ".join(path), "\n".join(body)
             body = []
-            if len(m.group(1)) == 1:
-                h1, h2 = m.group(2).strip(), ""
+            level = len(m.group(1))
+            title = m.group(2).strip()
+            if title.lower().startswith("answer") and path and path[-1].lower().startswith("question"):
+                path.append(title)  # "## Answer:" belongs under its "### Question:" heading
             else:
-                h2 = m.group(2).strip()
+                path = path[: level - 1] + [title]
         else:
             body.append(line)
     if body:
-        yield title(), "\n".join(body)
+        yield " > ".join(path), "\n".join(body)
+
+
+def _is_variants(section: str) -> bool:
+    return section.rsplit(" > ", 1)[-1].strip().lower() == "question variants"
 
 
 def _pack(body: str, limit: int = 1200) -> list[str]:
@@ -87,20 +94,31 @@ def _load_chunks() -> list[Chunk]:
     chunks: list[Chunk] = []
     for path in sorted(DOCS_DIR.glob("**/*.md")):
         text = _YAML_BLOCK.sub("", path.read_text(encoding="utf-8"))
-        for section, body in _sections(text):
+        parts = list(_sections(text))
+        # "Question Variants" lists hold no facts; fold them into the other chunks of the
+        # same top-level topic so questions phrased like them find the real answer.
+        variants: dict[str, str] = {}
+        for section, body in parts:
+            if _is_variants(section):
+                top = section.split(" > ", 1)[0]
+                variants[top] = f"{variants.get(top, '')} {body}"
+        for section, body in parts:
+            if _is_variants(section):
+                continue
+            aliases = variants.get(section.split(" > ", 1)[0], "")
             for piece in _pack(body):
                 piece = piece.strip().strip("-").strip()
                 if len(piece) < 30:
                     continue
-                chunks.append(Chunk(f"C{len(chunks) + 1:04d}", path.name, section, piece))
+                chunks.append(Chunk(f"C{len(chunks) + 1:04d}", path.name, section, piece, aliases))
     return chunks
 
 
 class Retriever:
     def __init__(self) -> None:
         self.chunks = _load_chunks()
-        # Index the section title too so heading words match.
-        self.bm25 = BM25Okapi([tokenize(f"{c.section} {c.text}") for c in self.chunks])
+        # Index the section title and topic questions too so heading/question words match.
+        self.bm25 = BM25Okapi([tokenize(f"{c.section} {c.text} {c.aliases}") for c in self.chunks])
 
     def search(self, query: str, k: int = 5) -> list[Chunk]:
         """Top-k chunks with a positive BM25 score; empty if nothing matches."""
