@@ -20,6 +20,9 @@ _STOP = set(
 _YAML_BLOCK = re.compile(r"```ya?ml.*?```", re.S)
 
 
+_SYNONYMS = {"stack": ["skill", "technical", "technolog", "language"], "tech": ["technical", "skill"]}
+
+
 def tokenize(text: str) -> list[str]:
     out = []
     for w in re.findall(r"[a-z0-9+#.]+", text.lower()):
@@ -32,6 +35,11 @@ def tokenize(text: str) -> list[str]:
                 break
         out.append(w)
     return out
+
+
+def expand_query(tokens: list[str]) -> list[str]:
+    """Add near-synonyms so "tech stack" also finds the Technical Skills sections."""
+    return tokens + [s for t in tokens for s in _SYNONYMS.get(t, [])]
 
 
 @dataclass(frozen=True)
@@ -62,8 +70,11 @@ def _sections(text: str):
             body = []
             level = len(m.group(1))
             title = m.group(2).strip()
-            if title.lower().startswith("answer") and path and path[-1].lower().startswith("question"):
-                path.append(title)  # "## Answer:" belongs under its "### Question:" heading
+            if title.endswith(":") and path:
+                # "## Answer:" / "## Tech Stack:" are sub-parts of the heading before them
+                while path[-1].endswith(":") and len(path) > 1:
+                    path.pop()
+                path.append(title)
             else:
                 path = path[: level - 1] + [title]
         else:
@@ -125,6 +136,6 @@ class Retriever:
         tokens = tokenize(query)
         if not tokens:
             return []
-        scores = self.bm25.get_scores(tokens)
+        scores = self.bm25.get_scores(expand_query(tokens))
         ranked = sorted(range(len(scores)), key=scores.__getitem__, reverse=True)[:k]
         return [self.chunks[i] for i in ranked if scores[i] > 0]
