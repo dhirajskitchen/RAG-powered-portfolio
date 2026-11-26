@@ -37,8 +37,13 @@ def tokenize(text: str) -> list[str]:
     return out
 
 
+_PROJECT_WORDS = {"knight", "retinal", "fundus", "coincradle", "glitchcon", "persona", "chatbot"}
+
+
 def expand_query(tokens: list[str]) -> list[str]:
     """Add near-synonyms so "tech stack" also finds the Technical Skills sections."""
+    if "project" in tokens or any(t in _PROJECT_WORDS for t in tokens):
+        return tokens  # asking about one project: keep its name dominant
     return tokens + [s for t in tokens for s in _SYNONYMS.get(t, [])]
 
 
