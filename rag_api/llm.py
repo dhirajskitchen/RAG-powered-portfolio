@@ -9,7 +9,12 @@ GEMINI_MODEL = os.getenv("GEMINI_CHAT_MODEL", "gemini-2.5-flash-lite")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
 MAX_TOKENS = 400
 
-_gemini = genai.Client(api_key=os.environ["GEMINI_API_KEY"]) if os.getenv("GEMINI_API_KEY") else None
+# system_instruction is only accepted on v1beta; pin it so a newer SDK default (v1) can't break calls.
+_gemini = (
+    genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options=types.HttpOptions(api_version="v1beta"))
+    if os.getenv("GEMINI_API_KEY")
+    else None
+)
 _groq = (
     AsyncOpenAI(api_key=os.environ["GROQ_API_KEY"], base_url="https://api.groq.com/openai/v1")
     if os.getenv("GROQ_API_KEY")
