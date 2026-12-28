@@ -111,7 +111,7 @@ Use `grounded` and `citations.length` to style replies. For example, show the "S
 ## 4. `GET /api/health`
 
 ```json
-{ "status": "ok", "chunks": 158 }
+{ "status": "ok", "chunks": 85 }
 ```
 
 `chunks` is the number of document chunks indexed. Use it for uptime monitors and to confirm your documents loaded. It does not call the LLM, so it is free.
@@ -219,7 +219,7 @@ question ──► greeting? ──yes──► canned reply (no LLM)
         cache hit? ──yes──► cached reply
                 │ no
                 ▼
-   BM25 search over about 160 chunks (top 5, in memory, <1 ms)
+   BM25 search over about 85 chunks (top 5, in memory, <1 ms)
                 │
         no matches? ──yes──► refusal (no LLM)
                 │ no
@@ -237,7 +237,7 @@ question ──► greeting? ──yes──► canned reply (no LLM)
 
 Why this design: the documents total about 20 KB, so a keyword index is enough. It avoids loading embedding and reranker models and keeps startup and per-request latency low. Typical latency is about 1 to 1.5 seconds, almost all of it the LLM call.
 
-Chunking: files in `context_documents/` are split on `#`, `##` and `###` headings (an `## Answer:` heading is nested under its `### Question:`), YAML blocks are removed, "Question Variants" lists are indexed as search aliases for the other chunks of the same topic instead of being separate chunks, and sections over about 1200 characters are split on paragraph boundaries. The `source` and `section` shown in citations come from the file name and these headings.
+Chunking: each file in `context_documents/` is parsed into a heading tree (a heading ending in `:`, such as `## Answer:` or `## Tech Stack:`, is nested under the heading before it) and YAML blocks are removed. A section of up to about 1200 characters stays one chunk with its sub-headings inline, so short lists like "Favorite Food: Biryani" are kept with their siblings; larger sections are split along their sub-headings, merging small neighbours up to about 600 characters, and long text on paragraph boundaries. "Question Variants" / "Interview Questions" lists, `Question:` lines and `Keywords:` / `Alternate Terms:` blocks are indexed as search aliases for their section but never shown to the LLM. The `source` and `section` shown in citations come from the file name and these headings.
 
 ---
 

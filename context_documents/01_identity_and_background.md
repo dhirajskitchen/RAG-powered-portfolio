@@ -698,8 +698,6 @@ My experience in AI, machine learning, backend development, and data science has
 
 I also want to contribute to meaningful projects, take on challenging responsibilities, and gradually grow into an engineer who can independently design and develop scalable solutions.
 
-_Before the interview, customize this answer by researching the company's products, technologies, engineering culture, and recent developments._
-
 ---
 
 ## Tell me about a challenge you faced.
@@ -800,7 +798,3 @@ tags:
 My short-term goal is to begin my career as a software engineer or AI/ML engineer, where I can apply my technical knowledge, gain industry experience, and work on challenging real-world problems.
 
 My long-term goal is to become a well-rounded engineer capable of designing and developing intelligent, scalable systems while continuously exploring advancements in technology.
-
-```
-
-```

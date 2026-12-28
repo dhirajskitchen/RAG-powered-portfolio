@@ -87,8 +87,6 @@ memories, experiences, coding stories, emotional moments
 Answer:
 Advice I usually give:
 
----
-
 - Stay consistent: small progress every day adds up to big results over time
 - Ask questions: never hesitate to ask, because asking early saves a lot of time and helps you learn faster
 

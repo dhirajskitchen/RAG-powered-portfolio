@@ -5,15 +5,10 @@
 ### Programming Languages
 
 Answer:
-I primarily use Python for AI,ML and Data Science projects,Javascript for web development and Java for DSA.
-
-## Experience:
-
-- Python developer Intern in Vish Gyana Technology Scolutions
-- Lead developer in Knight AI
+I primarily use Python for AI, ML and Data Science projects, JavaScript for web development and Java for DSA.
 
 Keywords:
-Python, JavaScript, TypeScript, Java, C++, programming languages
+Python, JavaScript, Java, C, C++, programming languages, coding languages
 
 Alternate Terms:
 
@@ -23,25 +18,37 @@ Alternate Terms:
 
 ---
 
+## Work Experience
+
+Answer:
+I have done two internships:
+
+- AI Engineer Intern at Knight Tech AI (June 2026 – Present): I engineered the backend logic and integrated advanced LLM capabilities for the Knight research companion platform, and managed version control pipelines and optimization workflows to keep the team's code reliable.
+- Backend Developer Intern at Vish Gyana Technology Solutions (May 2026 – June 2026): I developed Python projects, handled database design and integration, and improved application performance through debugging and optimization.
+
+Keywords:
+experience, internship, intern, job, work, employment, company, career, Knight Tech AI, Vish Gyana
+
+---
+
 ## Frameworks and Tools
 
 Answer:
 I have worked with:
 
----
-
 - LangChain
-- Scikitlearn
-- Tensorflow
+- Scikit-learn
+- TensorFlow
 - React
+- FastAPI
 - Express.js
 - Django
+- Node.js
 - Git
 - APIs
-- Node.js
 
 Keywords:
-FastAPI, Django, Flask, React, Node.js, APIs, Git, Docker
+frameworks, libraries, tools, FastAPI, Django, React, Node.js, APIs, Git
 
 ---
 
@@ -50,12 +57,10 @@ FastAPI, Django, Flask, React, Node.js, APIs, Git, Docker
 Answer:
 My AI/ML experience includes:
 
----
-
 - Working with computer vision models
 - Working with traditional ML models
-- Used LLM models APIs
-- Created production grade RAG based agents
+- Using LLM APIs
+- Creating production-grade RAG-based agents
 
 Keywords:
 AI, ML, machine learning, LLM, GenAI, RAG, embeddings, vector database
@@ -68,7 +73,7 @@ Alternate Phrases:
 
 ---
 
-# Project Template
+# Projects
 
 ## Knight – AI Based Research Companion
 
@@ -248,6 +253,60 @@ project, backend, APIs, AI, chatbot, database, architecture, deployment, RAG, LL
 
 ---
 
+## Chaotic Fractal-Based RNG Algorithm
+
+Answer:
+I developed a novel chaotic random number generator using polygon fractal geometry and nonlinear point-in-polygon mappings, proving positive Lyapunov exponents and topological entropy. I validated its randomness using NIST SP 800-22 and SP 800-90B, achieving 86.5% entropy efficiency and improved computational performance for cryptographic and stochastic-simulation applications.
+
+Keywords:
+random number generator, RNG, chaos theory, fractals, cryptography, research, NIST, entropy
+
+---
+
+## ML Based Disease Detection Research
+
+Answer:
+I built a computer vision model using the Bangladesh tomato leaves dataset and compared multiple machine learning models and preprocessing techniques to optimize disease classification accuracy.
+
+Keywords:
+tomato leaf disease, plant disease detection, computer vision, deep learning, machine learning, research, Python
+
+---
+
+# Hackathons and Competitions
+
+## Glitchcon '25
+
+Answer:
+In March 2025 my team secured 2nd place at Glitchcon '25, a Data Science-based hackathon organized by ECDS VIT Chennai and Autonom8. We built CoinCradle, a personalized financial wellness platform that helps users understand and manage their finances. I was primarily responsible for its AI chatbot, which gives personalized financial recommendations based on users' income and expenditure patterns.
+
+Keywords:
+hackathon, competition, CoinCradle, financial wellness, fintech, 2nd place, award
+
+---
+
+## Smart India Hackathon 2025
+
+Answer:
+For Smart India Hackathon 2025 (September 2025, organized by the Ministry of Education's Innovation Cell, Government of India), I built Kisaan Pro, an AI-driven precision farming solution that uses IoT sensors, real-time analytics, automated irrigation, and multilingual mobile and web applications to optimize resource utilization and improve agricultural productivity.
+
+Keywords:
+SIH, hackathon, competition, Kisaan Pro, agriculture, farming, IoT
+
+---
+
+## ServiceNow HackNow
+
+Answer:
+In the ServiceNow HackNow hackathon (July 2026 – September 2026, organized by ServiceNow and Deloitte), I designed KYC360 AI, a ServiceNow-based retail banking onboarding and continuous KYC compliance platform. It integrates an AI Compliance Agent, Document Intelligence (OCR), and Predictive Intelligence to automate identity verification, AML screening, risk-based approval workflows, and periodic Re-KYC. It reduces onboarding time by 50% and manual effort by 40% while ensuring 99.9% regulatory compliance.
+
+Keywords:
+hackathon, competition, KYC360, KYC, banking, compliance, ServiceNow, AML
+
+---
+
+# Working Style
+
 ## Debugging & Problem Solving
 
 Question: How do you debug problems?
@@ -272,7 +331,7 @@ debugging, troubleshooting, analytical thinking, root cause analysis
 Question: Have you worked in teams?
 
 Answer:
-I have worked in teams during \***\*\_multiple hackathons, in my internships and in my college projects\_\*\***.
+I have worked in teams during multiple hackathons, in my internships and in my college projects.
 
 ## My collaboration style:
 

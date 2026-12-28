@@ -140,7 +140,7 @@ music, playlists, coding songs
 
 ## Answer:
 
-I love travelling. I have visited 21 states and union territories in India and Sri Lanka, and the Himalayas were the most memorable trip. I also play cricket, badminton and swimming, enjoy gaming, cooking, and watching shows like Breaking Bad and Game of Thrones. I'm also a big Sherlock Holmes fan.
+I love travelling. I have visited 21 states and union territories in India and Sri Lanka, and the Himalayas were the most memorable trip. I also enjoy cricket, badminton and swimming, gaming, cooking, and watching shows like Breaking Bad and Game of Thrones. I'm also a big Sherlock Holmes fan.
 
 Keywords:
 hobbies, interests, personal life

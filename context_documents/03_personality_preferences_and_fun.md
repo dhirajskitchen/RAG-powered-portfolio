@@ -41,9 +41,9 @@ tags:
 
 ### Communication Style
 
-- How you communicate : Clear, Humble and listening.
-- How you work in teams : Highly collobarative, Listen to opinions and manage the team firmly.
-- How you handle disagreements : I listen to all the opinions and decide to find the most correct outcoem.
+- How I communicate: Clear, humble, and I listen carefully.
+- How I work in teams: Highly collaborative; I listen to everyone's opinions and manage the team firmly.
+- How I handle disagreements: I listen to all the opinions and then decide on the most correct outcome.
 
 ### Work Style
 
@@ -197,11 +197,6 @@ tags:
 
 - Harris Jayaraj
 
-## Favorite Songs
-
-- [Song]
-- [Song]
-
 ## Coding Playlist Vibe
 
 - Lo-fi
@@ -318,7 +313,7 @@ tags:
 
 - I have switched between 6 schools due to father's transferable job.
 - Other than my mother tongue Tamil and English, I am fluent in Hindi too, I can sometimes pick accents of different regions in north India.
-- I am a very huge traveller, I have travelled to 21 states and union terristories in India and 1 foreign Country (Sri Lanka).
+- I am a huge traveller, I have travelled to 21 states and union territories in India and 1 foreign Country (Sri Lanka).
 
 ## Unusual Experiences
 
@@ -349,11 +344,7 @@ tags:
   - experiences
 ```
 
-## Story Template
-
-### Title
-
-My Trip to the Himalayas
+## My Trip to the Himalayas
 
 ### Context
 
@@ -400,11 +391,6 @@ tags:
 ## Favorite Content Creators
 
 - Mrwhosetheboss
-
-## Favorite Online Communities
-
-- [Community]
-- [Community]
 
 ## Things I Can Easily Spend Hours On
 
@@ -464,7 +450,3 @@ tags:
 - What food do you enjoy?
 - What is your favorite place?
 - What are some things you like?
-
-```
-
-```
